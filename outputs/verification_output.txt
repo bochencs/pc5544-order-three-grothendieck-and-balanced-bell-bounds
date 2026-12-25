@@ -1,0 +1,7 @@
+PASS Check 1: Certificate SHA-256 and schema bounds verified (15 interpolated S^2 profile pairs, H=320, F=2^26, K=999, M=4200, 280 latitudes)
+PASS Check 2: Exact rational Bloch O_2 equivalence, noisy singlet, 3D midpoint, sub-sector L^2 norm deficit, SO(3) filter deficit, and Legendre Lyapunov identities
+PASS Check 3: From-scratch outward S^2 harmonic intervals (500 odd layers x 15 profiles) and Parseval norm-deficit bounds
+PASS Check 4: Exact 10^-24 integer bounds L_1=691977717327211484361139, E=283725591643699894, T=546631497913625075, margin=691976886970121927036170
+  Certified K_G(3)    <= 10^24 / 691976886970121927036170 <= 1.445134973190482 (< 1.445134973191, improving Correia 19 Dec 2026 < 1.44514021 and Pokutta 14 Dec 2026 < 1.445215237167)
+  Certified p_corr(2) >= 691976886970121927036170 / 10^24 >= 0.691976886970121 (> 0.691976886970, improving Correia 19 Dec 2026 >= 0.691974388176 and Pokutta 14 Dec 2026 > 0.691938456143)
+PASS Check 5: 5/5 negative tamper controls deterministically rejected
